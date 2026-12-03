@@ -31,15 +31,15 @@ export const cfg = {
   starNote: 'You found a secret star ✦ WRITE_A_SECRET_NOTE_HERE',
   secret: 'You found every surprise! WRITE_YOUR_SECRET_MESSAGE_HERE',
   letter: {
-    opening: 'Dear Meri slishhtiiie,',
-    body: 'WRITE_YOUR_PERSONAL_MESSAGE_HERE',
+    opening: 'slishhtiiie,',
+    body: 'Ohh my dear biwi ji ,aap meri life ki sabse best gift ho , mai bohot grateful hu ki aapke sath reh para hu and i love youu ekdum dil se that to yk , maine kabhi socha ni tha ki mere sapne aise sach honge mujhe like ye likhte hue bhi aanshu aare hehe mai bhi na ! mai bohot khush hu and i want ki aaghe life ham sath hi bitaye chahe kuch bhi ho , aapke aane se life mereko meaningful lagne lagi hai , mujhe khudpe bohot proud feel hora ki maina aapko us din pucha but thoda sa bura bhi ki jaldi kr dena tha but koina ,yk aap mere liye bohot special and I never want ki mai aapko kabhi rulao , dukhi kru , i and i confess ki jab jab maine aapko rote hue dekha ya suna hai , mujhe andhar se bohot bura laga hai aur mai raat bhar roya bhi hu jab call cut hojata aajtk ni bataya casue i never wanted ki baby mujhe aise dekhe , i want ki aap always haste raho sharmate raho , aur ye pehla Bday hai sath me bohot si cheeze plan ke hisab se ni hui hai uske liye mujhe regret rahega but ye time udaas hone ka ni hai its time to celebrate HAPPIE BIRTHDAY TO MY LOVELY BIWI MY Bestie MY GF MY BACCHA i hope sari wishes puri ho jaye aapki aur baaki mai to hu hi hehe , mai hamesha aapke side hu aapke sath hu so never hesitate okii janu , ik mai bohot pyaar me hu aapke sath like literally bohot zyada but ye chiz kabhi kamm ni hogi janu ye aapko jhelna hoga hehe , kabhi kabhi shayad kuch problems aaye but i want ki we figure it out together uske baad shutup bhi kr skte hai ek dusre ki khihihi,like meri life i mean wow yar T_T LYSM ,aur ha i remember first promise jo tha wo ye tha ki aapko acche se propose kru so it will happen ,now i dont want my baby to cry okii janu samjhe na... GOOD! IK maine baate repeat ki hogi but idk yar like i just labb youu dher sara mwuah!!!! once again HAPPIE BIRTHDAY TO MY LOVELY WIFIEE , I LOVE YOUUUU ♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡',
     closing: 'Always yours,',
-    signature: 'YOUR_NAME'
+    signature: 'harshie♡'
   },
   final: {
-    title: 'Happy Birthday, My Favourite Person.',
-    sub: 'Out of all the beautiful things in this world, I’m happiest that I get to know you.',
-    message: 'YOUR_FINAL_MESSAGE_HERE'
+    title: 'Happy Birthday, My Favv♡',
+    sub: 'Out of all the beautiful things in this world, I’m happiest that I get to know you hehehe♡',
+    message: 'lets just labb each other and shutup hehehe♡♡Alaabuuu cutu♡♡♡♡♡♡♡♡♡♡♡♡♡',
   }
 }
 // Add / remove / reorder freely. `ratio` only shapes the placeholder: '3/4' portrait, '1/1' square, '4/3' landscape.
